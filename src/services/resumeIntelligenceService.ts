@@ -50,7 +50,7 @@ export function auditResumeIntelligence(
   const improvementSuggestions: string[] = [
     'Add your verified Cisco Introduction to IoT Certification to the education & certifications section.',
     'Highlight quantifiable metrics in your WhatsApp Agri IoT project (e.g. "Reduced water usage by 35% using automated micro-controllers").',
-    'Include live GitHub links (dinesh37518/PROJECT-1 & PROJECT-2) directly next to engineering project titles.',
+    'Include live GitHub links (Kavinn2007/PROJECT-1 & PROJECT-2) directly next to engineering project titles.',
     'List Infosys Springboard Angular Web Certification to highlight Full-Stack frontend capabilities.'
   ];
 

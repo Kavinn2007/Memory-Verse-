@@ -163,10 +163,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       } catch (e) {}
     }
 
-    // Default for demo student (Dineshkumar M)
-    if (cleanEmail === 'dineshguru0609@gmail.com' || cleanEmail.includes('dineshkumar')) {
-      const dineshUser = { ...INITIAL_USER, email: cleanEmail, ...userDetails };
-      setUser(dineshUser);
+    // Default for demo student (KAVIN P)
+    if (cleanEmail === 'kavinp0609@gmail.com' || cleanEmail.includes('kavinp') || cleanEmail.includes('kavin')) {
+      const kavinUser = { ...INITIAL_USER, email: cleanEmail, ...userDetails };
+      setUser(kavinUser);
       setDocuments(INITIAL_DOCUMENTS);
       setSkills(INITIAL_SKILLS);
       setProjects(INITIAL_PROJECTS);

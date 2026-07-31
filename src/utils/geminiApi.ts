@@ -64,8 +64,8 @@ STRICT TRUTH CONSTRAINTS:
 - ONLY reference real items from ${user.name}'s profile below. NEVER invent fake projects, fake company experiences, or fictitious platform names.
 - If the user asks about an experience, certificate, project, or document that DOES NOT exist in their profile data, you MUST reply: "I couldn't find that information in your uploaded documents."
 - ${user.name}'s ONLY 2 projects are: 
-  1) WhatsApp Agriculture & Polyhouse IoT System (dinesh37518/PROJECT-1)
-  2) CAREER BRIDGE Student Record Management System (dinesh37518/PROJECT-2)
+  1) WhatsApp Agriculture & Polyhouse IoT System (Kavinn2007/PROJECT-1)
+  2) CAREER BRIDGE Student Record Management System (Kavinn2007/PROJECT-2)
 - ${user.name}'s verified education: SSLC in May 2022 (86%), HSC in May 2024 (77%), B.E. ECE at VSB Engineering College enrolled 16/09/2024 (Class of 2028).
 
 Candidate Profile Summary:
@@ -76,7 +76,7 @@ Candidate Profile Summary:
 - Compulsory Coding & Professional Links:
   - GitHub: ${user.githubUrl || user.github || 'Not provided'}
   - LinkedIn: ${user.linkedinUrl || user.linkedin || 'Not provided'}
-  - LeetCode: ${user.leetcodeUrl || 'https://leetcode.com/u/dinesh37518'}
+  - LeetCode: ${user.leetcodeUrl || 'https://leetcode.com/u/Kavinn2007'}
 - Optional Coding Links:
   - GeeksforGeeks: ${user.gfgUrl || 'Not provided'}
   - CodeChef: ${user.codechefUrl || 'Not provided'}
@@ -192,9 +192,9 @@ function generateOfflineRAGResponse(prompt: string, context: ContextData): strin
       `As a **B.E. ECE** student at **${user.college}** (Class of ${user.graduationYear}):\n\n` +
       `### 1. Target Recruitment Streams & Roles\n` +
       `• **Full Stack Web Development Track**: Target roles like Software Development Engineer (SDE-1) or Systems Engineer at companies such as **Zoho, Infosys, Accenture, TCS (Digital), and Cognizant**.\n` +
-      `  - *Key Asset*: **CAREER BRIDGE** Web App ([PROJECT-2](https://github.com/dinesh37518/PROJECT-2)), Infosys Springboard Angular Web Certification, and Neura Global Full Stack Internship.\n\n` +
+      `  - *Key Asset*: **CAREER BRIDGE** Web App ([PROJECT-2](https://github.com/Kavinn2007/PROJECT-2)), Infosys Springboard Angular Web Certification, and Neura Global Full Stack Internship.\n\n` +
       `• **IoT & Embedded Engineering Track**: Target roles like Technical Solutions Engineer or Embedded Engineer at companies like **Cisco, Robert Bosch, and L&T Technology Services**.\n` +
-      `  - *Key Asset*: **WhatsApp Agriculture & Polyhouse IoT System** ([PROJECT-1](https://github.com/dinesh37518/PROJECT-1)), Cisco Introduction to IoT Certification & Badge, Manfree Technologies Training, and TNEB Substation Training.\n\n` +
+      `  - *Key Asset*: **WhatsApp Agriculture & Polyhouse IoT System** ([PROJECT-1](https://github.com/Kavinn2007/PROJECT-1)), Cisco Introduction to IoT Certification & Badge, Manfree Technologies Training, and TNEB Substation Training.\n\n` +
       `### 2. High-Impact Preparation Steps\n` +
       `1. **Data Structures & Problem Solving**: Master core DSA (Arrays, Strings, Hash Maps, Searching/Sorting) using C/C++ or Python.\n` +
       `2. **Project Demonstrations**: Be prepared to explain the full architecture, API security (JWT/RBAC), and hardware-to-cloud integration of your 2 projects.\n` +
@@ -207,7 +207,7 @@ function generateOfflineRAGResponse(prompt: string, context: ContextData): strin
       `### Verified Credentials:\n` +
       `• **Infosys Springboard Angular Web Certification** (Issued July 14, 2025)\n` +
       `• **Neura Global Full Stack Internship** (Completed June 30, 2026)\n` +
-      `• **CAREER BRIDGE Web Application** ([dinesh37518/PROJECT-2](https://github.com/dinesh37518/PROJECT-2))\n\n` +
+      `• **CAREER BRIDGE Web Application** ([Kavinn2007/PROJECT-2](https://github.com/Kavinn2007/PROJECT-2))\n\n` +
       `### Key Interview Focus Areas:\n` +
       `1. Angular Components, Services, RxJS Observables, and Dependency Injection.\n` +
       `2. Node.js Express REST API endpoints, JWT authentication, and MySQL relational schemas.\n` +
@@ -221,7 +221,7 @@ function generateOfflineRAGResponse(prompt: string, context: ContextData): strin
       `• **Cisco Introduction to IoT Certification & Badge** (Issued Nov 30, 2025)\n` +
       `• **Manfree Technologies Embedded Systems Internship** (Completed June 22, 2026)\n` +
       `• **TNEB Karur Substation In-Plant Training** (Completed Dec 2025)\n` +
-      `• **WhatsApp Agriculture IoT System** ([dinesh37518/PROJECT-1](https://github.com/dinesh37518/PROJECT-1))\n\n` +
+      `• **WhatsApp Agriculture IoT System** ([Kavinn2007/PROJECT-1](https://github.com/Kavinn2007/PROJECT-1))\n\n` +
       `### Key Technical Preparation:\n` +
       `1. Sensor circuit interfacing with Arduino UNO and NodeMCU microcontrollers.\n` +
       `2. Embedded C programming, hardware interrupts, and communication protocols (UART/SPI/I2C).\n` +

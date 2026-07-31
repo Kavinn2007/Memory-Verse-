@@ -168,7 +168,7 @@ export const LoginPageView: React.FC = () => {
       return;
     }
 
-    if (cleanEmail === 'dineshguru0609@gmail.com' && studentPassword === 'Dinesh@123') {
+    if (cleanEmail === 'kavinp0609@gmail.com' && studentPassword === 'Kavin@123') {
       login(cleanEmail);
       setActiveRole('student');
       return;
@@ -199,10 +199,10 @@ export const LoginPageView: React.FC = () => {
 
   // Quick fill buttons
   const handleStudentQuickFill = () => {
-    setStudentEmail('dineshguru0609@gmail.com');
-    setStudentPassword('Dinesh@123');
+    setStudentEmail('kavinp0609@gmail.com');
+    setStudentPassword('Kavin@123');
     setErrorMessage('');
-    setSuccessMessage('Loaded Student credentials (dineshguru0609@gmail.com). Click Sign In to enter.');
+    setSuccessMessage('Loaded Student credentials (kavinp0609@gmail.com). Click Sign In to enter.');
   };
 
   const handleAdminQuickFill = () => {
@@ -414,7 +414,7 @@ export const LoginPageView: React.FC = () => {
                       required
                       value={studentEmail}
                       onChange={(e) => setStudentEmail(e.target.value)}
-                      placeholder="e.g. student@college.edu or dineshguru0609@gmail.com"
+                      placeholder="e.g. student@college.edu or kavinp0609@gmail.com"
                       className="w-full soft-3d-input rounded-xl pl-10 pr-4 py-3 text-xs text-slate-200 font-mono"
                     />
                   </div>
@@ -466,7 +466,7 @@ export const LoginPageView: React.FC = () => {
                           required
                           value={studentEmail}
                           onChange={(e) => setStudentEmail(e.target.value)}
-                          placeholder="e.g. dinesh.ece@vsbec.ac.in"
+                          placeholder="e.g. kavin.ece@vsbec.ac.in"
                           className="w-full soft-3d-input rounded-xl pl-10 pr-4 py-3 text-xs text-slate-200 font-mono"
                         />
                       </div>
@@ -544,7 +544,7 @@ export const LoginPageView: React.FC = () => {
                             required
                             value={name}
                             onChange={(e) => setName(e.target.value)}
-                            placeholder="e.g. Dineshkumar M"
+                            placeholder="e.g. KAVIN P"
                             className="w-full soft-3d-input rounded-xl pl-9 pr-3 py-2 text-xs text-white"
                           />
                         </div>

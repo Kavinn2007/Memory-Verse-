@@ -14,11 +14,11 @@ import {
 
 export const DEFAULT_STUDENT_AVATAR = 'https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=400';
 
-// Male photo for student Dineshkumar M
+// Male photo for student KAVIN P
 export const INITIAL_USER: UserProfile = {
-  id: 'usr_dinesh_01',
-  name: 'Dineshkumar M',
-  email: 'dineshguru0609@gmail.com',
+  id: 'usr_kavin_01',
+  name: 'KAVIN P',
+  email: 'kavinp0609@gmail.com',
   regNo: '922524106001',
   avatarUrl: DEFAULT_STUDENT_AVATAR,
   college: 'VSB Engineering College, Karur',
@@ -28,18 +28,18 @@ export const INITIAL_USER: UserProfile = {
   degree: 'B.E. – Electronics & Communication Engineering',
   graduationYear: 2028,
   phone: '+91 7904554720',
-  github: 'https://github.com/dinesh37518',
-  linkedin: 'https://www.linkedin.com/in/dineshkumar-m-9a6ba2312',
-  portfolio: 'https://github.com/dinesh37518',
+  github: 'https://github.com/Kavinn2007',
+  linkedin: 'https://www.linkedin.com/in/KAVIN P-m-9a6ba2312',
+  portfolio: 'https://github.com/Kavinn2007',
 
   // Compulsory Coding & Social Profile URLs
-  githubUrl: 'https://github.com/dinesh37518',
-  linkedinUrl: 'https://www.linkedin.com/in/dineshkumar-m-9a6ba2312',
-  leetcodeUrl: 'https://leetcode.com/u/dinesh37518',
+  githubUrl: 'https://github.com/Kavinn2007',
+  linkedinUrl: 'https://www.linkedin.com/in/KAVIN P-m-9a6ba2312',
+  leetcodeUrl: 'https://leetcode.com/u/Kavinn2007',
 
   // Optional Coding Profiles
-  gfgUrl: 'https://auth.geeksforgeeks.org/user/dinesh37518',
-  codechefUrl: 'https://www.codechef.com/users/dinesh37518',
+  gfgUrl: 'https://auth.geeksforgeeks.org/user/Kavinn2007',
+  codechefUrl: 'https://www.codechef.com/users/Kavinn2007',
 
   bio: 'Electronics & Communication Engineering student at VSB Engineering College passionate about Full-Stack Web Development, Embedded Systems, IoT, Data Analytics, and AI platforms.',
   role: 'student',
@@ -58,7 +58,7 @@ export const ADMIN_USER: UserProfile = {
   degree: 'Master of Information Security',
   graduationYear: 2022,
   phone: '+1 (800) 555-MVAI',
-  github: 'https://github.com/dinesh37518',
+  github: 'https://github.com/Kavinn2007',
   linkedin: 'https://linkedin.com/company/memoryverse-ai',
   portfolio: 'https://memoryverse.ai/admin',
   bio: 'Head Platform Administrator overseeing student digital identities, OCR metadata accuracy, and database security.',
@@ -69,9 +69,9 @@ export const ADMIN_USER: UserProfile = {
 
 export const INITIAL_DOCUMENTS: DocumentItem[] = [
   {
-    id: 'doc_res_dinesh',
-    title: 'Dineshkumar M Master Resume 2026',
-    fileName: 'Dineshkumar_M_Resume_ECE_FullStack.pdf',
+    id: 'doc_res_kavin',
+    title: 'KAVIN P Master Resume 2026',
+    fileName: 'KAVIN P_M_Resume_ECE_FullStack.pdf',
     fileType: 'pdf',
     fileSize: 1450000,
     uploadDate: '2026-02-01',
@@ -79,7 +79,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     url: 'https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf',
     hash: 'a1b2c3d4e5f67890123456789abcdef0123456789abcdef0123456789abcdef0',
     status: 'analyzed',
-    originalName: 'Dineshkumar_M_Resume_ECE_FullStack.pdf',
+    originalName: 'KAVIN P_M_Resume_ECE_FullStack.pdf',
     extractedMetadata: {
       category: 'Resume',
       organization: 'VSB Engineering College, Karur',
@@ -87,8 +87,8 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       skills: ['Frontend Developer', 'Data Analytics', 'C and C++', 'Java', 'Python', 'Arduino IDE', 'MATLAB', 'Embedded C', 'HTML', 'CSS', 'JavaScript', 'Angular', 'Node.js', 'Express.js', 'MySQL'],
       technologies: ['Full Stack Web Development', 'Arduino', 'Embedded C', 'IoT', 'MySQL Database'],
       languages: ['Tamil', 'English', 'Hindi'],
-      keywords: ['Resume', 'ECE Undergrad', 'Full-Stack Developer', 'Embedded Systems', 'VSB College', 'dinesh37518'],
-      summary: 'Verified single-page resume of Dineshkumar M detailing B.E. ECE studies (CGPA 7.7), 3 internships, 3 major web & IoT projects, 3 certifications, and Ideathon honors.',
+      keywords: ['Resume', 'ECE Undergrad', 'Full-Stack Developer', 'Embedded Systems', 'VSB College', 'Kavinn2007'],
+      summary: 'Verified single-page resume of KAVIN P detailing B.E. ECE studies (CGPA 7.7), 3 internships, 3 major web & IoT projects, 3 certifications, and Ideathon honors.',
       experienceLevel: 'Advanced'
     }
   },
@@ -100,7 +100,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 2100000,
     uploadDate: '2025-07-14',
     category: 'Certifications',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/INFOSYS%20ANGULAR%20WEB%20CERTIFICATION.pdf',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/INFOSYS%20ANGULAR%20WEB%20CERTIFICATION.pdf',
     hash: 'b2c3d4e5f67890123456789abcdef0123456789abcdef0123456789abcdef01',
     status: 'analyzed',
     originalName: 'INFOSYS ANGULAR WEB CERTIFICATION.pdf',
@@ -111,12 +111,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       certificateName: 'Angular Full Stack Certification',
       issueDate: '2025-07-14',
       credentialId: 'INFOSYS-ANG-FS-992014',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/INFOSYS%20ANGULAR%20WEB%20CERTIFICATION.pdf',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/INFOSYS%20ANGULAR%20WEB%20CERTIFICATION.pdf',
       skills: ['Angular', 'TypeScript', 'Node.js', 'Express.js', 'MySQL', 'REST API Architecture'],
       technologies: ['Web Architecture', 'Single Page Applications'],
       languages: ['TypeScript', 'JavaScript', 'HTML/CSS'],
       keywords: ['Infosys', 'Angular', 'Full Stack', 'Certificate'],
-      summary: 'Original Infosys Springboard certification document from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original Infosys Springboard certification document from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Advanced'
     }
   },
@@ -128,7 +128,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 1650000,
     uploadDate: '2026-07-02',
     category: 'Internships',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/FULLSTACK%20DEVELOPMENT%20INTERNSHIP%20CERTIFICATE.jpeg',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/FULLSTACK%20DEVELOPMENT%20INTERNSHIP%20CERTIFICATE.jpeg',
     hash: 'e5f67890123456789abcdef0123456789abcdef0123456789abcdef01234',
     status: 'analyzed',
     originalName: 'FULLSTACK DEVELOPMENT INTERNSHIP CERTIFICATE.jpeg',
@@ -139,12 +139,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       issueDate: '2026-06-30',
       duration: '1 Month (01.06.2026 to 30.06.2026)',
       credentialId: 'NG/SIP/2026/035',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/FULLSTACK%20DEVELOPMENT%20INTERNSHIP%20CERTIFICATE.jpeg',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/FULLSTACK%20DEVELOPMENT%20INTERNSHIP%20CERTIFICATE.jpeg',
       skills: ['Full Stack Development', 'Angular', 'Node.js', 'Express.js', 'MySQL'],
       technologies: ['Responsive Web Design', 'RESTful API Development', 'MySQL Database'],
       languages: ['JavaScript', 'HTML', 'CSS', 'SQL'],
       keywords: ['Full Stack Internship', 'Neura Global', 'Web Development'],
-      summary: 'Original Neura Global Full Stack Internship completion certificate (NG/SIP/2026/035) from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original Neura Global Full Stack Internship completion certificate (NG/SIP/2026/035) from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Advanced'
     }
   },
@@ -156,7 +156,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 1540000,
     uploadDate: '2026-06-24',
     category: 'Internships',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/EMBEDDED%20SYSTEMS%20INTERNSHIP%20CERTIFICATE.jpeg',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/EMBEDDED%20SYSTEMS%20INTERNSHIP%20CERTIFICATE.jpeg',
     hash: 'f67890123456789abcdef0123456789abcdef0123456789abcdef012345',
     status: 'analyzed',
     originalName: 'EMBEDDED SYSTEMS INTERNSHIP CERTIFICATE.jpeg',
@@ -167,12 +167,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       issueDate: '2026-06-24',
       duration: '2 Weeks (08.06.2026 to 22.06.2026)',
       credentialId: 'MF26/EMD/028',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/EMBEDDED%20SYSTEMS%20INTERNSHIP%20CERTIFICATE.jpeg',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/EMBEDDED%20SYSTEMS%20INTERNSHIP%20CERTIFICATE.jpeg',
       skills: ['Embedded C', 'Arduino IDE', 'Sensors Interfacing', 'Circuit Design'],
       technologies: ['Microcontrollers', 'Arduino Uno', 'Sensor Interfacing'],
       languages: ['Embedded C', 'C++'],
       keywords: ['Manfree Technologies', 'Embedded C', 'Arduino'],
-      summary: 'Original Manfree Technologies Embedded Systems internship completion certificate (MF26/EMD/028) from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original Manfree Technologies Embedded Systems internship completion certificate (MF26/EMD/028) from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Intermediate'
     }
   },
@@ -184,7 +184,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 1750000,
     uploadDate: '2025-11-30',
     category: 'Certifications',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/CISCO%20INTRODUCTION%20TO%20IOT.pdf',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/CISCO%20INTRODUCTION%20TO%20IOT.pdf',
     hash: 'c1s2c3o4i5o6t7890123456789abcdef0123456789abcdef0123456789abcdef',
     status: 'analyzed',
     originalName: 'CISCO INTRODUCTION TO IOT.pdf',
@@ -195,12 +195,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       certificateName: 'Introduction to IoT',
       issueDate: '2025-11-30',
       credentialId: 'CISCO-IOT-9920',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/CISCO%20INTRODUCTION%20TO%20IOT.pdf',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/CISCO%20INTRODUCTION%20TO%20IOT.pdf',
       skills: ['Internet of Things (IoT)', 'Sensors & Automation', 'Network Connectivity'],
       technologies: ['IoT Architecture', 'Smart Devices'],
       languages: ['English'],
       keywords: ['Cisco', 'IoT', 'Introduction to IoT'],
-      summary: 'Original Cisco Introduction to IoT certification PDF from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original Cisco Introduction to IoT certification PDF from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Advanced'
     }
   },
@@ -212,7 +212,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 850000,
     uploadDate: '2025-11-30',
     category: 'Certifications',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/CISCO%20BADGE.png',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/CISCO%20BADGE.png',
     hash: 'b1a2d3g4e5f67890123456789abcdef0123456789abcdef0123456789abcdef',
     status: 'analyzed',
     originalName: 'CISCO BADGE.png',
@@ -221,12 +221,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       organization: 'Cisco',
       certificateName: 'Cisco IoT Badge',
       issueDate: '2025-11-30',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/CISCO%20BADGE.png',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/CISCO%20BADGE.png',
       skills: ['IoT Systems', 'Network Connectivity'],
       technologies: ['Cisco Digital Credential'],
       languages: ['English'],
       keywords: ['Cisco', 'Badge', 'IoT'],
-      summary: 'Original Cisco IoT verified digital badge PNG from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original Cisco IoT verified digital badge PNG from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Advanced'
     }
   },
@@ -238,7 +238,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 1420000,
     uploadDate: '2025-08-31',
     category: 'Certifications',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/HP%20AI%20for%20Beginners.pdf',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/HP%20AI%20for%20Beginners.pdf',
     hash: 'h1p2a3i4b5e6g7890123456789abcdef0123456789abcdef0123456789abcdef',
     status: 'analyzed',
     originalName: 'HP AI for Beginners.pdf',
@@ -247,12 +247,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       organization: 'HP LIFE Learning Platform',
       certificateName: 'AI for Beginners',
       issueDate: '2025-08-31',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/HP%20AI%20for%20Beginners.pdf',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/HP%20AI%20for%20Beginners.pdf',
       skills: ['Artificial Intelligence', 'Machine Learning Basics', 'AI Ethics'],
       technologies: ['AI Platforms', 'Prompts'],
       languages: ['English'],
       keywords: ['HP', 'AI for Beginners', 'HP LIFE'],
-      summary: 'Original HP LIFE AI for Beginners certificate PDF from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original HP LIFE AI for Beginners certificate PDF from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Intermediate'
     }
   },
@@ -264,7 +264,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 1510000,
     uploadDate: '2025-08-31',
     category: 'Certifications',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/HP%20Agile%20Project%20Management.pdf',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/HP%20Agile%20Project%20Management.pdf',
     hash: 'h1p2a3g4i5l6e7890123456789abcdef0123456789abcdef0123456789abcdef',
     status: 'analyzed',
     originalName: 'HP Agile Project Management.pdf',
@@ -273,12 +273,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       organization: 'HP LIFE',
       certificateName: 'Agile Project Management',
       issueDate: '2025-08-31',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/HP%20Agile%20Project%20Management.pdf',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/HP%20Agile%20Project%20Management.pdf',
       skills: ['Agile Methodology', 'Scrum Framework', 'Sprint Planning'],
       technologies: ['Project Management Tools'],
       languages: ['English'],
       keywords: ['HP', 'Agile', 'Project Management'],
-      summary: 'Original HP LIFE Agile Project Management certificate PDF from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original HP LIFE Agile Project Management certificate PDF from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Advanced'
     }
   },
@@ -290,7 +290,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 1390000,
     uploadDate: '2025-08-31',
     category: 'Certifications',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/HP%20Business%20Email.pdf',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/HP%20Business%20Email.pdf',
     hash: 'h1p2e3m4a5i6l7890123456789abcdef0123456789abcdef0123456789abcdef',
     status: 'analyzed',
     originalName: 'HP Business Email.pdf',
@@ -299,12 +299,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       organization: 'HP LIFE',
       certificateName: 'Business Email Communications',
       issueDate: '2025-08-31',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/HP%20Business%20Email.pdf',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/HP%20Business%20Email.pdf',
       skills: ['Professional Communication', 'Email Writing', 'Corporate Etiquette'],
       technologies: ['Email Clients'],
       languages: ['English'],
       keywords: ['HP', 'Business Email', 'Communication'],
-      summary: 'Original HP LIFE Business Email certificate PDF from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original HP LIFE Business Email certificate PDF from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Intermediate'
     }
   },
@@ -316,7 +316,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
     fileSize: 1620000,
     uploadDate: '2024-11-02',
     category: 'Certifications',
-    url: 'https://raw.githubusercontent.com/dinesh37518/CERTIFICATIONS/main/FREEDOMWITH%20AI.pdf',
+    url: 'https://raw.githubusercontent.com/Kavinn2007/CERTIFICATIONS/main/FREEDOMWITH%20AI.pdf',
     hash: 'f1r2e3e4d5o6m7890123456789abcdef0123456789abcdef0123456789abcdef',
     status: 'analyzed',
     originalName: 'FREEDOMWITH AI.pdf',
@@ -325,12 +325,12 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       organization: 'Freedom with AI Platform',
       certificateName: 'Freedom with AI Masterclass',
       issueDate: '2024-11-02',
-      verificationUrl: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/FREEDOMWITH%20AI.pdf',
+      verificationUrl: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/FREEDOMWITH%20AI.pdf',
       skills: ['Generative AI Tools', 'Prompt Engineering', 'AI Productivity'],
       technologies: ['ChatGPT', 'Claude', 'Midjourney'],
       languages: ['English'],
       keywords: ['Freedom with AI', 'AI Masterclass'],
-      summary: 'Original Freedom with AI Masterclass certificate PDF from GitHub repository dinesh37518/CERTIFICATIONS.',
+      summary: 'Original Freedom with AI Masterclass certificate PDF from GitHub repository Kavinn2007/CERTIFICATIONS.',
       experienceLevel: 'Advanced'
     }
   },
@@ -380,7 +380,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       skills: ['Arduino IDE', 'Embedded C', 'IoT Sensors', 'WhatsApp Bot API', 'Smart Farming'],
       technologies: ['Arduino', 'Soil Moisture Sensor', 'NodeMCU ESP8266', 'Twilio WhatsApp Bot', 'Python API'],
       languages: ['Embedded C', 'Python'],
-      keywords: ['Smart Agriculture', 'IoT', 'WhatsApp Bot', 'Arduino', 'dinesh37518/PROJECT-1'],
+      keywords: ['Smart Agriculture', 'IoT', 'WhatsApp Bot', 'Arduino', 'Kavinn2007/PROJECT-1'],
       summary: 'Arduino-based smart agriculture & polyhouse farming project integrated with a WhatsApp bot for automated land moisture updates, temperature control, and smart farming efficiency.',
       experienceLevel: 'Advanced'
     }
@@ -405,7 +405,7 @@ export const INITIAL_DOCUMENTS: DocumentItem[] = [
       skills: ['Angular', 'Node.js', 'Express.js', 'MySQL', 'Role-Based Authentication', 'Placement Data Management'],
       technologies: ['Angular CLI', 'Express REST API', 'MySQL Database', 'JWT Auth'],
       languages: ['TypeScript', 'JavaScript', 'SQL', 'HTML/CSS'],
-      keywords: ['CareerBridge', 'Student Management System', 'Angular', 'Node.js', 'dinesh37518/PROJECT-2'],
+      keywords: ['CareerBridge', 'Student Management System', 'Angular', 'Node.js', 'Kavinn2007/PROJECT-2'],
       summary: 'Web-based Student Record Management System managing student academic profiles, placement info, and placement data with role-based security.',
       experienceLevel: 'Advanced'
     }
@@ -444,7 +444,7 @@ export const INITIAL_SKILLS: SkillItem[] = [
     category: 'Frameworks',
     level: 'Expert',
     score: 94,
-    sourceDocumentIds: ['doc_cert_infosys_01', 'doc_intern_neuro', 'doc_proj_cb', 'doc_res_dinesh'],
+    sourceDocumentIds: ['doc_cert_infosys_01', 'doc_intern_neuro', 'doc_proj_cb', 'doc_res_kavin'],
     relatedProjectIds: ['prj_career_bridge', 'prj_skillbridge'],
     relatedCertificateIds: ['cert_infosys_ang'],
     relatedInternshipIds: ['int_neuro_global'],
@@ -456,7 +456,7 @@ export const INITIAL_SKILLS: SkillItem[] = [
     category: 'Technical',
     level: 'Advanced',
     score: 91,
-    sourceDocumentIds: ['doc_cert_infosys_01', 'doc_intern_neuro', 'doc_proj_cb', 'doc_res_dinesh'],
+    sourceDocumentIds: ['doc_cert_infosys_01', 'doc_intern_neuro', 'doc_proj_cb', 'doc_res_kavin'],
     relatedProjectIds: ['prj_career_bridge', 'prj_skillbridge'],
     relatedCertificateIds: ['cert_infosys_ang'],
     relatedInternshipIds: ['int_neuro_global'],
@@ -468,7 +468,7 @@ export const INITIAL_SKILLS: SkillItem[] = [
     category: 'Programming Languages',
     level: 'Advanced',
     score: 89,
-    sourceDocumentIds: ['doc_cert_nptel_py', 'doc_res_dinesh'],
+    sourceDocumentIds: ['doc_cert_nptel_py', 'doc_res_kavin'],
     relatedProjectIds: ['prj_whatsapp_agri'],
     relatedCertificateIds: ['cert_nptel_py'],
     relatedInternshipIds: [],
@@ -480,7 +480,7 @@ export const INITIAL_SKILLS: SkillItem[] = [
     category: 'Tools',
     level: 'Advanced',
     score: 92,
-    sourceDocumentIds: ['doc_intern_manfree', 'doc_proj_agri', 'doc_res_dinesh'],
+    sourceDocumentIds: ['doc_intern_manfree', 'doc_proj_agri', 'doc_res_kavin'],
     relatedProjectIds: ['prj_whatsapp_agri'],
     relatedCertificateIds: [],
     relatedInternshipIds: ['int_manfree'],
@@ -492,7 +492,7 @@ export const INITIAL_SKILLS: SkillItem[] = [
     category: 'Domain Skills',
     level: 'Advanced',
     score: 87,
-    sourceDocumentIds: ['doc_cert_nptel_cn', 'doc_res_dinesh'],
+    sourceDocumentIds: ['doc_cert_nptel_cn', 'doc_res_kavin'],
     relatedProjectIds: ['prj_whatsapp_agri'],
     relatedCertificateIds: ['cert_nptel_cn'],
     relatedInternshipIds: [],
@@ -504,7 +504,7 @@ export const INITIAL_SKILLS: SkillItem[] = [
     category: 'Programming Languages',
     level: 'Intermediate',
     score: 84,
-    sourceDocumentIds: ['doc_res_dinesh', 'doc_cert_nptel_cn'],
+    sourceDocumentIds: ['doc_res_kavin', 'doc_cert_nptel_cn'],
     relatedProjectIds: [],
     relatedCertificateIds: ['cert_nptel_cn'],
     relatedInternshipIds: [],
@@ -520,8 +520,8 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     technologies: ['Arduino IDE', 'Embedded C', 'NodeMCU ESP8266', 'WhatsApp Twilio Bot', 'Sensors'],
     skillsUsed: ['Embedded C & Arduino IDE', 'Python & Data Analytics', 'Computer Networks & IP Protocol'],
     teamSize: 3,
-    githubLink: 'https://github.com/dinesh37518/PROJECT-1',
-    demoLink: 'https://github.com/dinesh37518/PROJECT-1',
+    githubLink: 'https://github.com/Kavinn2007/PROJECT-1',
+    demoLink: 'https://github.com/Kavinn2007/PROJECT-1',
     reportDocId: 'doc_proj_agri',
     screenshotUrls: [
       'https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&q=80&w=800'
@@ -538,8 +538,8 @@ export const INITIAL_PROJECTS: ProjectItem[] = [
     ],
     readmeContent: `# WhatsApp Agriculture & Polyhouse IoT Monitoring System
 
-**Developer**: Dineshkumar M (VSB Engineering College, Karur)  
-**GitHub Repo**: [https://github.com/dinesh37518/PROJECT-1](https://github.com/dinesh37518/PROJECT-1)
+**Developer**: KAVIN P (VSB Engineering College, Karur)  
+**GitHub Repo**: [https://github.com/Kavinn2007/PROJECT-1](https://github.com/Kavinn2007/PROJECT-1)
 
 ## Overview
 An end-to-end IoT smart agriculture solution enabling automated land monitoring and polyhouse farming management. By combining Arduino hardware microcontrollers with a WhatsApp bot interface, farmers receive instant alerts and can control irrigation pumps remotely.
@@ -563,8 +563,8 @@ An end-to-end IoT smart agriculture solution enabling automated land monitoring 
     technologies: ['HTML5', 'CSS3', 'JavaScript', 'Angular', 'Node.js', 'Express.js', 'MySQL'],
     skillsUsed: ['Angular & Frontend Development', 'Node.js, Express.js & MySQL'],
     teamSize: 4,
-    githubLink: 'https://github.com/dinesh37518/PROJECT-2',
-    demoLink: 'https://github.com/dinesh37518/PROJECT-2',
+    githubLink: 'https://github.com/Kavinn2007/PROJECT-2',
+    demoLink: 'https://github.com/Kavinn2007/PROJECT-2',
     reportDocId: 'doc_intern_neuro',
     screenshotUrls: [
       'https://images.unsplash.com/photo-1559027615-cd4628902d4a?auto=format&fit=crop&q=80&w=800'
@@ -580,8 +580,8 @@ An end-to-end IoT smart agriculture solution enabling automated land monitoring 
     ],
     readmeContent: `# SkillBridge NGO Volunteer Web Platform
 
-**Developer**: Dineshkumar M  
-**GitHub Repo**: [https://github.com/dinesh37518/PROJECT-2](https://github.com/dinesh37518/PROJECT-2)
+**Developer**: KAVIN P  
+**GitHub Repo**: [https://github.com/Kavinn2007/PROJECT-2](https://github.com/Kavinn2007/PROJECT-2)
 
 ## Overview
 SkillBridge connects social non-profits with motivated volunteers. NGOs can publish events, manage volunteer attendance, and issue digital participation certificates.
@@ -598,8 +598,8 @@ SkillBridge connects social non-profits with motivated volunteers. NGOs can publ
     technologies: ['Angular', 'Node.js', 'Express.js', 'MySQL', 'JWT Security', 'TailwindCSS'],
     skillsUsed: ['Angular & Frontend Development', 'Node.js, Express.js & MySQL'],
     teamSize: 3,
-    githubLink: 'https://github.com/dinesh37518/PROJECT-2',
-    demoLink: 'https://github.com/dinesh37518/PROJECT-2',
+    githubLink: 'https://github.com/Kavinn2007/PROJECT-2',
+    demoLink: 'https://github.com/Kavinn2007/PROJECT-2',
     reportDocId: 'doc_proj_cb',
     screenshotUrls: [
       'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&q=80&w=800'
@@ -616,8 +616,8 @@ SkillBridge connects social non-profits with motivated volunteers. NGOs can publ
     ],
     readmeContent: `# CAREER BRIDGE WEB APPLICATION
 
-**Developer**: Dineshkumar M  
-**GitHub Repo**: [https://github.com/dinesh37518/PROJECT-2](https://github.com/dinesh37518/PROJECT-2)
+**Developer**: KAVIN P  
+**GitHub Repo**: [https://github.com/Kavinn2007/PROJECT-2](https://github.com/Kavinn2007/PROJECT-2)
 
 ## Overview
 CAREER BRIDGE is a Student Record Management System built for colleges to manage student academic portfolios, placement eligibility, and campus recruitment drives.
@@ -632,7 +632,7 @@ CAREER BRIDGE is a Student Record Management System built for colleges to manage
 - **Frontend**: Angular CLI, TypeScript, HTML5, CSS3, RxJS, TailwindCSS
 - **Backend**: Node.js, Express.js RESTful API engine
 - **Database**: MySQL relational database
-- **GitHub Repository**: [https://github.com/dinesh37518/PROJECT-2](https://github.com/dinesh37518/PROJECT-2)`
+- **GitHub Repository**: [https://github.com/Kavinn2007/PROJECT-2](https://github.com/Kavinn2007/PROJECT-2)`
   }
 ];
 
@@ -691,7 +691,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'Infosys Springboard',
     date: '2025-07-14',
     credentialId: 'INFOSYS-ANG-FS-992014',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/INFOSYS%20ANGULAR%20WEB%20CERTIFICATION.pdf',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/INFOSYS%20ANGULAR%20WEB%20CERTIFICATION.pdf',
     skillsGained: ['Angular & Frontend Development', 'Node.js, Express.js & MySQL'],
     documentId: 'doc_cert_infosys_01',
     status: 'Active'
@@ -702,7 +702,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'Neura Global',
     date: '2026-07-02',
     credentialId: 'NG/SIP/2026/035',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/FULLSTACK%20DEVELOPMENT%20INTERNSHIP%20CERTIFICATE.jpeg',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/FULLSTACK%20DEVELOPMENT%20INTERNSHIP%20CERTIFICATE.jpeg',
     skillsGained: ['Angular', 'Node.js', 'Express.js', 'MySQL'],
     documentId: 'doc_intern_neuro',
     status: 'Active'
@@ -713,7 +713,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'Manfree Technologies – Coimbatore',
     date: '2026-06-24',
     credentialId: 'MF26/EMD/028',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/EMBEDDED%20SYSTEMS%20INTERNSHIP%20CERTIFICATE.jpeg',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/EMBEDDED%20SYSTEMS%20INTERNSHIP%20CERTIFICATE.jpeg',
     skillsGained: ['Embedded C & Arduino IDE', 'Sensors Interfacing', 'Circuit Design'],
     documentId: 'doc_intern_manfree',
     status: 'Active'
@@ -724,7 +724,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'Cisco Networking Academy',
     date: '2025-11-30',
     credentialId: 'CISCO-IOT-9920',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/CISCO%20INTRODUCTION%20TO%20IOT.pdf',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/CISCO%20INTRODUCTION%20TO%20IOT.pdf',
     skillsGained: ['Internet of Things (IoT)', 'Sensors & Automation', 'Network Connectivity'],
     documentId: 'doc_cert_cisco_iot',
     status: 'Active'
@@ -735,7 +735,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'Cisco',
     date: '2025-11-30',
     credentialId: 'CISCO-BADGE-2025',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/CISCO%20BADGE.png',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/CISCO%20BADGE.png',
     skillsGained: ['IoT Systems', 'Network Connectivity'],
     documentId: 'doc_cert_cisco_badge',
     status: 'Active'
@@ -746,7 +746,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'HP LIFE Learning Platform',
     date: '2025-08-31',
     credentialId: '7fbdc071-39aa-4551-adda-05681d4d141d',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/HP%20AI%20for%20Beginners.pdf',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/HP%20AI%20for%20Beginners.pdf',
     skillsGained: ['Artificial Intelligence', 'Machine Learning Basics'],
     documentId: 'doc_cert_hp_ai',
     status: 'Active'
@@ -757,7 +757,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'HP LIFE',
     date: '2025-08-31',
     credentialId: 'cc3def39-61e2-48c7-857c-a52e43519a2a',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/HP%20Agile%20Project%20Management.pdf',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/HP%20Agile%20Project%20Management.pdf',
     skillsGained: ['Agile Methodology', 'Scrum Framework', 'Sprint Planning'],
     documentId: 'doc_cert_hp_agile',
     status: 'Active'
@@ -768,7 +768,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'HP LIFE',
     date: '2025-08-31',
     credentialId: 'HP-EMAIL-2025',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/HP%20Business%20Email.pdf',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/HP%20Business%20Email.pdf',
     skillsGained: ['Professional Communication', 'Email Writing'],
     documentId: 'doc_cert_hp_email',
     status: 'Active'
@@ -779,7 +779,7 @@ export const INITIAL_CERTIFICATIONS: CertificationItem[] = [
     issuingOrganization: 'Freedom with AI Platform',
     date: '2024-11-02',
     credentialId: 'FREEDOM-AI-2024',
-    verificationLink: 'https://github.com/dinesh37518/CERTIFICATIONS/blob/main/FREEDOMWITH%20AI.pdf',
+    verificationLink: 'https://github.com/Kavinn2007/CERTIFICATIONS/blob/main/FREEDOMWITH%20AI.pdf',
     skillsGained: ['Generative AI Tools', 'Prompt Engineering', 'AI Productivity'],
     documentId: 'doc_cert_freedom_ai',
     status: 'Active'
@@ -926,7 +926,7 @@ export const INITIAL_TIMELINE: TimelineEvent[] = [
     date: '2026-07-15',
     title: 'Built CAREER BRIDGE Student Record System Web App',
     category: 'Projects',
-    description: 'Developed student record management system with Angular, Node, and MySQL (dinesh37518/PROJECT-2).',
+    description: 'Developed student record management system with Angular, Node, and MySQL (Kavinn2007/PROJECT-2).',
     documentId: 'doc_proj_cb',
     relatedIds: ['prj_career_bridge'],
     type: 'project',
@@ -939,7 +939,7 @@ export const INITIAL_NOTIFICATIONS: AppNotification[] = [
     id: 'notif_01',
     type: 'ai_analysis_complete',
     title: 'AI OCR & Metadata Extraction Complete',
-    message: 'Extracted Angular, Node.js, MySQL, and Embedded C skills from Dineshkumar M\'s uploaded credentials.',
+    message: 'Extracted Angular, Node.js, MySQL, and Embedded C skills from KAVIN P\'s uploaded credentials.',
     date: '2026-02-01T10:30:00Z',
     read: false
   },
@@ -947,34 +947,34 @@ export const INITIAL_NOTIFICATIONS: AppNotification[] = [
     id: 'notif_02',
     type: 'timeline_update',
     title: 'GitHub Repositories Synchronized',
-    message: 'Linked GitHub profile https://github.com/dinesh37518 including PROJECT-1 (IoT Polyhouse Farming) and PROJECT-2 (CareerBridge).',
+    message: 'Linked GitHub profile https://github.com/Kavinn2007 including PROJECT-1 (IoT Polyhouse Farming) and PROJECT-2 (CareerBridge).',
     date: '2026-02-01T09:15:00Z',
     read: true
   }
 ];
 
 export const INITIAL_NODES: GraphNode[] = [
-  { id: 'n_dinesh', label: 'Dineshkumar M (Student)', type: 'document', category: 'Identity', score: 100, x: 400, y: 300, details: 'B.E. ECE Student at VSB Engineering College (dinesh37518)' },
-  { id: 'n_doc_res', label: 'Dineshkumar Resume', type: 'document', category: 'Resume', docId: 'doc_res_dinesh', x: 250, y: 150, details: 'Master ECE & Full Stack Resume' },
+  { id: 'n_kavin', label: 'KAVIN P (Student)', type: 'document', category: 'Identity', score: 100, x: 400, y: 300, details: 'B.E. ECE Student at VSB Engineering College (Kavinn2007)' },
+  { id: 'n_doc_res', label: 'KAVIN P Resume', type: 'document', category: 'Resume', docId: 'doc_res_kavin', x: 250, y: 150, details: 'Master ECE & Full Stack Resume' },
   { id: 'n_doc_infosys', label: 'Infosys Angular Cert', type: 'document', category: 'Certifications', docId: 'doc_cert_infosys_01', x: 550, y: 150, details: 'Angular Full Stack Certification' },
-  { id: 'n_doc_agri', label: 'WhatsApp Agri IoT (PROJECT-1)', type: 'document', category: 'Projects', docId: 'doc_proj_agri', x: 200, y: 420, details: 'dinesh37518/PROJECT-1' },
+  { id: 'n_doc_agri', label: 'WhatsApp Agri IoT (PROJECT-1)', type: 'document', category: 'Projects', docId: 'doc_proj_agri', x: 200, y: 420, details: 'Kavinn2007/PROJECT-1' },
   { id: 'n_doc_ideathon', label: 'Ideathon 1st Award', type: 'document', category: 'Achievements', docId: 'doc_ach_ideathon', x: 600, y: 420, details: '1st Place Ideathon Trophy' },
   { id: 'n_sk_angular', label: 'Angular & Frontend', type: 'skill', category: 'Skill', score: 94, x: 480, y: 200, details: 'Verified across Infosys Cert & Neuro Global' },
   { id: 'n_sk_embedded', label: 'Embedded C & Arduino', type: 'skill', category: 'Skill', score: 92, x: 180, y: 260, details: 'Verified in Manfree & WhatsApp Agri IoT' },
   { id: 'n_sk_py', label: 'Python & Data Analytics', type: 'skill', category: 'Skill', score: 89, x: 380, y: 180, details: 'Verified in NPTEL Certification' },
-  { id: 'n_prj_cb', label: 'CareerBridge Web App (PROJECT-2)', type: 'project', category: 'Project', x: 460, y: 460, details: 'dinesh37518/PROJECT-2' },
+  { id: 'n_prj_cb', label: 'CareerBridge Web App (PROJECT-2)', type: 'project', category: 'Project', x: 460, y: 460, details: 'Kavinn2007/PROJECT-2' },
   { id: 'n_int_neuro', label: 'Neuro Global Internship', type: 'internship', category: 'Internship', x: 680, y: 220, details: 'Full Stack Development Intern' }
 ];
 
 export const INITIAL_EDGES: GraphEdge[] = [
-  { id: 'e1', source: 'n_dinesh', target: 'n_doc_res', relationship: 'OWNED_BY' },
-  { id: 'e2', source: 'n_dinesh', target: 'n_doc_infosys', relationship: 'OWNED_BY' },
-  { id: 'e3', source: 'n_dinesh', target: 'n_doc_agri', relationship: 'OWNED_BY' },
-  { id: 'e4', source: 'n_dinesh', target: 'n_doc_ideathon', relationship: 'OWNED_BY' },
+  { id: 'e1', source: 'n_kavin', target: 'n_doc_res', relationship: 'OWNED_BY' },
+  { id: 'e2', source: 'n_kavin', target: 'n_doc_infosys', relationship: 'OWNED_BY' },
+  { id: 'e3', source: 'n_kavin', target: 'n_doc_agri', relationship: 'OWNED_BY' },
+  { id: 'e4', source: 'n_kavin', target: 'n_doc_ideathon', relationship: 'OWNED_BY' },
   { id: 'e5', source: 'n_doc_infosys', target: 'n_sk_angular', relationship: 'VALIDATED_BY_CERT' },
   { id: 'e6', source: 'n_doc_agri', target: 'n_sk_embedded', relationship: 'USED_IN_PROJECT' },
   { id: 'e7', source: 'n_int_neuro', target: 'n_sk_angular', relationship: 'GAINED_AT_INTERNSHIP' },
-  { id: 'e8', source: 'n_doc_ideathon', target: 'n_dinesh', relationship: 'AWARDED_TO' }
+  { id: 'e8', source: 'n_doc_ideathon', target: 'n_kavin', relationship: 'AWARDED_TO' }
 ];
 
 export const INITIAL_JOBS: import('../types').JobApplication[] = [

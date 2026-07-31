@@ -14,7 +14,7 @@ export function generatePortfolioContent(
 
   const projectSummaries = topProjects.map(p => ({
     name: p.name,
-    description: `${p.description} Tech Stack: ${p.technologies.join(', ')}. Repository: ${p.githubLink || 'dinesh37518/PROJECT'}`,
+    description: `${p.description} Tech Stack: ${p.technologies.join(', ')}. Repository: ${p.githubLink || 'Kavinn2007/PROJECT'}`,
     tech: p.technologies
   }));
 
@@ -25,7 +25,7 @@ export function generatePortfolioContent(
     `• Backend & Database: Node.js, Express.js, REST API Security, MySQL\n` +
     `• IoT & Embedded: Arduino IDE, Embedded C, Cisco IoT Networking, Sensor Integration\n` +
     `• Key Projects: WhatsApp Agriculture IoT System & CAREER BRIDGE Student Management System\n\n` +
-    `📫 Let's connect! Email: ${user.email} | GitHub: ${user.github || 'github.com/dinesh37518'}`;
+    `📫 Let's connect! Email: ${user.email} | GitHub: ${user.github || 'github.com/Kavinn2007'}`;
 
   const resumeSummary = `Enthusiastic and technically skilled B.E. ECE student with ${internships.length} internships in Full-Stack Web Development and Embedded Systems. Proficient in Angular, Node.js, Python, C/C++, and MySQL. Recognized for building real-time IoT polyhouse platforms and student management software. Target Roles: Software Engineer / Full Stack Developer / Embedded Engineer.`;
 

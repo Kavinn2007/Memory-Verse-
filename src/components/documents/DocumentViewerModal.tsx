@@ -270,7 +270,7 @@ export const DocumentViewerModal: React.FC<DocumentViewerModalProps> = ({ docume
                   <p className="text-xs text-slate-400 italic">This is to certify that</p>
                   
                   <div className="py-2 px-6 rounded-2xl bg-indigo-950/60 border border-indigo-500/40 inline-block shadow-lg">
-                    <h3 className="text-xl font-black text-indigo-300 tracking-wide">{user?.name || 'Dineshkumar M'}</h3>
+                    <h3 className="text-xl font-black text-indigo-300 tracking-wide">{user?.name || 'KAVIN P'}</h3>
                   </div>
 
                   <p className="text-xs text-slate-300 max-w-lg mx-auto leading-relaxed pt-1">

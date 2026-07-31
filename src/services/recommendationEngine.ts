@@ -56,7 +56,7 @@ export function generateAIRecommendations(
     id: 'rec_github_readmes',
     category: 'Portfolio',
     title: 'Enhance GitHub Repository README Documentation',
-    reason: 'Add architectural diagrams and API endpoints to dinesh37518/PROJECT-1 & PROJECT-2.',
+    reason: 'Add architectural diagrams and API endpoints to Kavinn2007/PROJECT-1 & PROJECT-2.',
     impact: 'Medium'
   });
 

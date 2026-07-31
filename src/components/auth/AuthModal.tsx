@@ -13,9 +13,9 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
   const [mode, setMode] = useState<'login' | 'register' | 'forgot' | 'verify'>('login');
   
   // Credentials
-  const [email, setEmail] = useState('dineshguru0609@gmail.com');
-  const [password, setPassword] = useState('Dinesh@123');
-  const [name, setName] = useState('Dineshkumar M');
+  const [email, setEmail] = useState('kavinp0609@gmail.com');
+  const [password, setPassword] = useState('Kavin@123');
+  const [name, setName] = useState('KAVIN P');
   const [college, setCollege] = useState('VSB Engineering College, Karur');
   const [errorMessage, setErrorMessage] = useState('');
   const [successMessage, setSuccessMessage] = useState('');
@@ -38,8 +38,8 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
       }
 
       // Validate Student Credentials
-      if (email.trim().toLowerCase() === 'dineshguru0609@gmail.com' && password === 'Dinesh@123') {
-        login('dineshguru0609@gmail.com');
+      if (email.trim().toLowerCase() === 'kavinp0609@gmail.com' && password === 'Kavin@123') {
+        login('kavinp0609@gmail.com');
         setActiveRole('student');
         onClose();
         return;
@@ -60,9 +60,9 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
   };
 
   const handleStudentQuickLogin = () => {
-    setEmail('dineshguru0609@gmail.com');
-    setPassword('Dinesh@123');
-    login('dineshguru0609@gmail.com');
+    setEmail('kavinp0609@gmail.com');
+    setPassword('Kavin@123');
+    login('kavinp0609@gmail.com');
     setActiveRole('student');
     onClose();
   };
@@ -171,7 +171,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                     required
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    placeholder="e.g. Dineshkumar M"
+                    placeholder="e.g. KAVIN P"
                     className="w-full soft-3d-input rounded-xl pl-10 pr-4 py-2.5 text-xs text-slate-200"
                   />
                 </div>
@@ -205,7 +205,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="dineshguru0609@gmail.com"
+                    placeholder="kavinp0609@gmail.com"
                     className="w-full soft-3d-input rounded-xl pl-10 pr-4 py-2.5 text-xs text-slate-200 font-mono"
                   />
                 </div>
@@ -273,7 +273,7 @@ export const AuthModal: React.FC<AuthModalProps> = ({ isOpen, onClose }) => {
 
         <div className="mt-6 pt-4 border-t border-white/10 text-center text-[10px] text-slate-400 space-y-1">
           <p className="font-semibold text-slate-300">Default Auth Accounts:</p>
-          <p className="font-mono">Student: <span className="text-indigo-300">dineshguru0609@gmail.com</span> / <span className="text-indigo-300">Dinesh@123</span></p>
+          <p className="font-mono">Student: <span className="text-indigo-300">kavinp0609@gmail.com</span> / <span className="text-indigo-300">Kavin@123</span></p>
           <p className="font-mono">Admin: <span className="text-purple-300">adminofmemoryverse@gmail.com</span> / <span className="text-purple-300">Admin@123</span></p>
         </div>
 

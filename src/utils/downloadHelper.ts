@@ -1,6 +1,6 @@
 import { DocumentItem } from '../types';
 
-export const downloadDocumentFile = (doc: DocumentItem, userName: string = 'Dineshkumar M') => {
+export const downloadDocumentFile = (doc: DocumentItem, userName: string = 'KAVIN P') => {
   // If the doc has a direct file URL (raw GitHub URL, blob URL, or data URL), open/download it directly
   if (doc.url && (doc.url.startsWith('blob:') || doc.url.startsWith('data:') || doc.url.startsWith('http://') || doc.url.startsWith('https://'))) {
     const link = document.createElement('a');

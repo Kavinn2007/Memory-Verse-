@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dinesh37518.github.io/MEMORYVERSE-AI-PROJECT/">
+  <a href="https://Kavinn2007.github.io/Memory-Verse-/">
     <img src="https://img.shields.io/badge/🚀_Live_Demo-MemoryVerse_AI-6366f1?style=for-the-badge&labelColor=1e1b4b" alt="Live Demo" />
   </a>
   &nbsp;
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <a href="https://dinesh37518.github.io/MEMORYVERSE-AI-PROJECT/">🌐 Live Demo</a> •
+  <a href="https://Kavinn2007.github.io/Memory-Verse-/">🌐 Live Demo</a> •
   <a href="#-features">Features</a> •
   <a href="#-tech-stack">Tech Stack</a> •
   <a href="#-getting-started">Getting Started</a> •
@@ -32,7 +32,7 @@
 
 ## 🌐 Live Demo
 
-> **👉 [https://dinesh37518.github.io/MEMORYVERSE-AI-PROJECT/](https://dinesh37518.github.io/MEMORYVERSE-AI-PROJECT/)**
+> **👉 [https://Kavinn2007.github.io/Memory-Verse-/](https://Kavinn2007.github.io/Memory-Verse-/)**
 
 Experience the full platform instantly — no installation required.
 
@@ -156,10 +156,10 @@ Think of it as your **AI-powered career vault** that remembers everything you've
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/dinesh37518/MEMORYVERSE-AI-PROJECT.git
+git clone https://github.com/Kavinn2007/Memory-Verse-.git
 
 # 2. Navigate to the project directory
-cd MEMORYVERSE-AI-PROJECT
+cd Memory-Verse-
 
 # 3. Install dependencies
 npm install
@@ -246,7 +246,7 @@ MemoryVerse AI follows a **premium dark-mode glassmorphism** design language:
 
 | Role | Email | Password |
 |------|-------|----------|
-| **Student** | `dinesh@memoryverse.ai` | `password123` |
+| **Student** | `kavin@memoryverse.ai` | `password123` |
 | **Admin** | `admin@memoryverse.ai` | `admin123` |
 
 > ⚠️ *These are demo credentials for the live preview. In production, implement proper authentication.*
@@ -279,9 +279,9 @@ Contributions are welcome! Here's how you can help:
 
 ## 👨‍💻 Author
 
-**Dineshkumar M**
+**KAVIN P**
 
-- GitHub: [@dinesh37518](https://github.com/dinesh37518)
+- GitHub: [@Kavinn2007](https://github.com/Kavinn2007)
 
 ---
 
@@ -292,11 +292,11 @@ This project is open source and available under the [MIT License](LICENSE).
 ---
 
 <p align="center">
-  Made with ❤️ and AI by <strong>Dineshkumar M</strong>
+  Made with ❤️ and AI by <strong>KAVIN P</strong>
 </p>
 
 <p align="center">
-  <a href="https://dinesh37518.github.io/MEMORYVERSE-AI-PROJECT/">
+  <a href="https://Kavinn2007.github.io/Memory-Verse-/">
     <img src="https://img.shields.io/badge/🌐_Visit_Live_App-MemoryVerse_AI-6366f1?style=for-the-badge&labelColor=1e1b4b" alt="Visit Live App" />
   </a>
 </p>
